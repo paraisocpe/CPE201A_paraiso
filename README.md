@@ -1,2 +1,2 @@
 # CPE201A_paraiso
-This repository is only for CPE201A
+This repository is only for CPE201A PLEASE IGNORE WAYNEPARAISO
